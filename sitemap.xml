@@ -10,10 +10,16 @@
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/aio.html</loc>
+  </url>
+  <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/citation.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/f-droid.html</loc>
+  </url>
+  <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/images.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/index.html</loc>
@@ -28,19 +34,31 @@
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/aio.html</loc>
+  </url>
+  <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/citation.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/f-droid.html</loc>
   </url>
   <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/images.html</loc>
+  </url>
+  <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/index.html</loc>
+  </url>
+  <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/instructor-notes.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/introduction.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/jargon-busting.html</loc>
+  </url>
+  <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/key-points.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/one-up-one-down.html</loc>
@@ -55,10 +73,16 @@
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor/scheme.html</loc>
   </url>
   <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/instructor-notes.html</loc>
+  </url>
+  <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/introduction.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/jargon-busting.html</loc>
+  </url>
+  <url>
+    <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/key-points.html</loc>
   </url>
   <url>
     <loc>https://bkmgit.github.io/LambdaNative-and-FDroid/one-up-one-down.html</loc>
